@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Clientel</title>
+</head>
+<body>
+    <h1>Sistema NetFlix</h1>
+
+    <form action="" method="GET">
+        <input type="number" name="id_cliente" placeholder="Digite o ID">
+
+        <button type="submit">Buscar</button>
+    </form>
+    <hr>
+
+    {% if cliente %}
+
+    <h2>Cliente Encontrado</h2>
+
+    <p>Nome: {{ cliente.nome }}</p>
+
+    <p>E-mail: {{ cliente.email }}</p>
+    
+    <p>Plano: {{ cliente.plano }}</p>
+    <p></p>
+
+    {% endif %}
+</body>
+</html>
